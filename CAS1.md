@@ -1,4 +1,5 @@
-Black Cards:
+Black Cards: http://cardsagainstscience.com/uploads/3/3/4/3/3343345/cas500black.pdf
+
 When I opened the incubator this morning, I found _________.
 
 I published my first paper in the journal of _______.
@@ -265,7 +266,8 @@ Campus lab safety protocol requires you to always put on your __________ before 
 
 Your conclusion is flawed because you failed to reconcile __________ with ____________.
 
-White Cards:
+White Cards: http://cardsagainstscience.com/uploads/3/3/4/3/3343345/cas500white.pdf
+
 Mouth Pipetting.
 
 Repetitive stress injury.
